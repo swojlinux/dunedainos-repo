@@ -1,0 +1,32 @@
+Architectures: amd64 all
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 04:54:07 +0000
+Description: DunedainOS - wyglad systemu
+Label: DunedainOS
+Origin: DunedainOS
+Suite: stable
+MD5Sum:
+ d56bfd0e79fd6c54ce69ac7a2255fe68              189 Release
+ 580b6a0559123d6687999c85db5570ca              702 main/binary-all/Packages
+ d8a2274775e5b41353ac6cce99bb29c9              522 main/binary-all/Packages.gz
+ 580b6a0559123d6687999c85db5570ca              702 main/binary-amd64/Packages
+ d8a2274775e5b41353ac6cce99bb29c9              522 main/binary-amd64/Packages.gz
+SHA1:
+ 88b4f37cdecf663ac6e2854fa7e956a3994fa2e1              189 Release
+ a7dea7325d18826628bef19aabaeae3f5bbefd70              702 main/binary-all/Packages
+ f6252aae2e60cfd5579cc1ce64c08df14485a693              522 main/binary-all/Packages.gz
+ a7dea7325d18826628bef19aabaeae3f5bbefd70              702 main/binary-amd64/Packages
+ f6252aae2e60cfd5579cc1ce64c08df14485a693              522 main/binary-amd64/Packages.gz
+SHA256:
+ 9c2541ac2894635cf3a08da45618c18b8dbad58e7b94fa212fa4aa131d26c5bb              189 Release
+ 39130a606bfa618ed46eb9b29b0d137c26c30bd78361051dd204705da45aa30a              702 main/binary-all/Packages
+ b69740a4408fd56c16334c894e2adbed3211dccd61abdb12293414dad3f3e7ad              522 main/binary-all/Packages.gz
+ 39130a606bfa618ed46eb9b29b0d137c26c30bd78361051dd204705da45aa30a              702 main/binary-amd64/Packages
+ b69740a4408fd56c16334c894e2adbed3211dccd61abdb12293414dad3f3e7ad              522 main/binary-amd64/Packages.gz
+SHA512:
+ a98b5d138466a7b95184def38a72470ee81762cd248f8973e7d0d6d303041b54c597623fb9debd4c8563382d767ce13a6d8f6eb72696e3db92cd817cbe5684b8              189 Release
+ 0b3efb390d39055eccfa34517a256a161af76846825f129ee848798a9d5407f8cf1a4e24a5b5590f658f16ab7a805a61fda6083eef7031d283c77d9bd67d5dbe              702 main/binary-all/Packages
+ 0a81f055c92d0d40a10c11a1ed3893c377c93503636f66ea5c3a40388778ddb80c83dca061ca269455010a47854c7f5b18418abec5e82eabc8f73334d0adccb1              522 main/binary-all/Packages.gz
+ 0b3efb390d39055eccfa34517a256a161af76846825f129ee848798a9d5407f8cf1a4e24a5b5590f658f16ab7a805a61fda6083eef7031d283c77d9bd67d5dbe              702 main/binary-amd64/Packages
+ 0a81f055c92d0d40a10c11a1ed3893c377c93503636f66ea5c3a40388778ddb80c83dca061ca269455010a47854c7f5b18418abec5e82eabc8f73334d0adccb1              522 main/binary-amd64/Packages.gz
