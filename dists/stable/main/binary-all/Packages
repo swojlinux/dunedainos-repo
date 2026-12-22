@@ -1,5 +1,22 @@
 Package: dunedainos
 Architecture: all
+Version: 0.9.1
+Priority: optional
+Section: misc
+Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
+Depends: python3-gi, gir1.2-gtk-4.0
+Filename: pool/main/dunedainos_0.9.1_all.deb
+Size: 2328204
+MD5sum: 4cb4b0ac5e6ac74e9369f59ff4b6421c
+SHA1: e9b5b72c99be7942333b27d958272dfc5b1d7d53
+SHA256: b7323ee92a6fb21152bd2a8d4e9b455245e423d8cdf302cebaff1f4940094de0
+SHA512: 73736c18acb72de322e5da0cc41738fbf3ef4ed5c01b97714861a8f5cd6f9753770468e8272c73c51da1efa617972ff73fa5ea55d03fd7b1fc1c4d4f9de83a51
+Description: DunedainOS - wygląd systemu
+ Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
+ ekran logowania i ekran powitalny „Witaj w DunedainOS”.
+
+Package: dunedainos
+Architecture: all
 Version: 0.9
 Priority: optional
 Section: misc
