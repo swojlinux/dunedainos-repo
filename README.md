@@ -1,10 +1,10 @@
-# dunedainos-repo
+# DunedainOS
 
-Repozytorium **wyglądu** DunedainOS: motywy KDE, GNOME i XFCE, tapety, gwiazda
-Dúnedainów, ekran startowy i ekran powitalny. Wszystko inne pochodzi z mirrora
-Ubuntu i z Flathuba.
+Repozytorium DunedainOS: motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów,
+ekran startowy, ekran powitalny i przycisk "Zaktualizuj system".
+Reszta systemu i aplikacje pochodzą z oficjalnego mirrora Ubuntu i z Flathuba.
 
-Najnowsza wersja: **0.9.5**
+Najnowsza wersja: **0.9.6**
 
-Zainstalowany DunedainOS korzysta z niego sam - wystarczy przycisk
-„Zaktualizuj system”. Więcej: https://swoj-linux.pl
+Zainstalowany DunedainOS pobiera stąd poprawki sam, przyciskiem "Zaktualizuj system".
+Więcej: https://swoj-linux.pl
