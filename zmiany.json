@@ -1,0 +1,78 @@
+{
+ "wersje": [
+  {
+   "wersja": "1.0.3",
+   "data": "2026-12-24",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "DunedainOS Obraz: jasność, kontrast, nasycenie i ostrość w grach (vkBasalt)",
+     "en": "DunedainOS Obraz: brightness, contrast, saturation and sharpness in games (vkBasalt)"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Karta DunedainOS Obraz w zakładce Granie ekranu powitalnego",
+     "en": "DunedainOS Obraz card on the Gaming tab of the welcome screen"
+    }
+   ]
+  },
+  {
+   "wersja": "1.0.2",
+   "data": "2026-12-23",
+   "zmiany": [
+    {
+     "typ": "naprawione",
+     "pl": "Instalowanie ArtCrafta z ekranu powitalnego",
+     "en": "Installing ArtCraft from the welcome screen"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Przycisk Kopiuj w zakładce Granie pokazuje, że skopiował",
+     "en": "The Copy button on the Gaming tab now shows that it copied"
+    }
+   ]
+  },
+  {
+   "wersja": "1.0.1",
+   "data": "2026-12-23",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "ArtCraft do zainstalowania w zakładce Aplikacje ekranu powitalnego",
+     "en": "ArtCraft can be installed from the Apps tab of the welcome screen"
+    }
+   ]
+  },
+  {
+   "wersja": "1.0",
+   "data": "2026-12-22",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Pierwsze publiczne wydanie DunedainOS, oparte na Ubuntu 26.04 LTS",
+     "en": "First public release of DunedainOS, based on Ubuntu 26.04 LTS"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Instalator z wyborem pulpitu: KDE Plasma, GNOME albo XFCE",
+     "en": "Installer with a choice of desktop: KDE Plasma, GNOME or XFCE"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Steam, GameMode i MangoHud od razu po instalacji",
+     "en": "Steam, GameMode and MangoHud ready right after install"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Ekran powitalny po polsku i angielsku: sterowniki, migawki, granie i aplikacje",
+     "en": "Welcome screen in Polish and English: drivers, snapshots, gaming and apps"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Przycisk \"Zaktualizuj system\" i automatyczne poprawki bezpieczeństwa",
+     "en": "\"Update system\" button and automatic security updates"
+    }
+   ]
+  }
+ ]
+}

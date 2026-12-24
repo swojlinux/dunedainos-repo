@@ -1,0 +1,2 @@
+! Instalowanie ArtCrafta z ekranu powitalnego | Installing ArtCraft from the welcome screen
+! Przycisk Kopiuj w zakładce Granie pokazuje, że skopiował | The Copy button on the Gaming tab now shows that it copied

@@ -1,0 +1,5 @@
++ Pierwsze publiczne wydanie DunedainOS, oparte na Ubuntu 26.04 LTS | First public release of DunedainOS, based on Ubuntu 26.04 LTS
++ Instalator z wyborem pulpitu: KDE Plasma, GNOME albo XFCE | Installer with a choice of desktop: KDE Plasma, GNOME or XFCE
++ Steam, GameMode i MangoHud od razu po instalacji | Steam, GameMode and MangoHud ready right after install
++ Ekran powitalny po polsku i angielsku: sterowniki, migawki, granie i aplikacje | Welcome screen in Polish and English: drivers, snapshots, gaming and apps
++ Przycisk "Zaktualizuj system" i automatyczne poprawki bezpieczeństwa | "Update system" button and automatic security updates
