@@ -1,6 +1,27 @@
 {
  "wersje": [
   {
+   "wersja": "1.0.4",
+   "data": "2026-12-24",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Biblioteka DunedainOS: poradniki krok po kroku, także bez internetu",
+     "en": "DunedainOS Library: step-by-step guides, offline too"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Karta \"Napisz do nas\" w Pomocy ekranu powitalnego",
+     "en": "\"Write to us\" card in the welcome screen Help tab"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Ekran powitalny nie wyłącza się, gdy brakuje jakiegoś programu",
+     "en": "The welcome screen no longer crashes when an app is missing"
+    }
+   ]
+  },
+  {
    "wersja": "1.0.3",
    "data": "2026-12-24",
    "zmiany": [

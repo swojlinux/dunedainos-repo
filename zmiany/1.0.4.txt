@@ -1,0 +1,3 @@
++ Biblioteka DunedainOS: poradniki krok po kroku, także bez internetu | DunedainOS Library: step-by-step guides, offline too
++ Karta "Napisz do nas" w Pomocy ekranu powitalnego | "Write to us" card in the welcome screen Help tab
+! Ekran powitalny nie wyłącza się, gdy brakuje jakiegoś programu | The welcome screen no longer crashes when an app is missing
