@@ -1,6 +1,32 @@
 {
  "wersje": [
   {
+   "wersja": "1.0.5",
+   "data": "2026-12-24",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Zakładka \"Mój komputer\" w ekranie powitalnym, z kopiowaniem danych do zgłoszenia",
+     "en": "\"My computer\" tab in the welcome screen, with copying the details for a support request"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Wybór przeglądarek w instalatorze: Firefox, Opera GX, Brave, Chrome, Vivaldi, LibreWolf",
+     "en": "Browser choice in the installer: Firefox, Opera GX, Brave, Chrome, Vivaldi, LibreWolf"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Nowe poradniki w Bibliotece: uprawnienia, sudo, ścieżki, logi i ściąga poleceń",
+     "en": "New Library guides: permissions, sudo, paths, logs and a command cheat sheet"
+    },
+    {
+     "typ": "dodane",
+     "pl": "btop do podglądu obciążenia komputera",
+     "en": "btop for watching system load"
+    }
+   ]
+  },
+  {
    "wersja": "1.0.4",
    "data": "2026-12-24",
    "zmiany": [

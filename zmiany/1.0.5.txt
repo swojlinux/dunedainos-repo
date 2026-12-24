@@ -1,0 +1,4 @@
++ Zakładka "Mój komputer" w ekranie powitalnym, z kopiowaniem danych do zgłoszenia | "My computer" tab in the welcome screen, with copying the details for a support request
++ Wybór przeglądarek w instalatorze: Firefox, Opera GX, Brave, Chrome, Vivaldi, LibreWolf | Browser choice in the installer: Firefox, Opera GX, Brave, Chrome, Vivaldi, LibreWolf
++ Nowe poradniki w Bibliotece: uprawnienia, sudo, ścieżki, logi i ściąga poleceń | New Library guides: permissions, sudo, paths, logs and a command cheat sheet
++ btop do podglądu obciążenia komputera | btop for watching system load
