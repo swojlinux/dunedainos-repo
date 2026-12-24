@@ -1,6 +1,17 @@
 {
  "wersje": [
   {
+   "wersja": "1.0.6",
+   "data": "2026-12-24",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Przeglądarki w ekranie powitalnym: instalacja i wybór domyślnej",
+     "en": "Browsers in the welcome screen: install and choose the default"
+    }
+   ]
+  },
+  {
    "wersja": "1.0.5",
    "data": "2026-12-24",
    "zmiany": [
