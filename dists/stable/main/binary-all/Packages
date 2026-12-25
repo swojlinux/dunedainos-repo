@@ -1,22 +1,5 @@
 Package: dunedainos
 Architecture: all
-Version: 1.0.6
-Priority: optional
-Section: misc
-Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
-Depends: python3-gi, gir1.2-gtk-4.0, python3-pil, vkbasalt, btop
-Filename: pool/main/dunedainos_1.0.6_all.deb
-Size: 2355748
-MD5sum: f9ff4d1a8781155fa2d255cd8d61a49b
-SHA1: 084fc124995b75ba6846df7fbf07061e90f3c473
-SHA256: 76bd5a23297fad1827ce69bda754d7097e98445bc2232daea25ffb1a2fe4fb70
-SHA512: 80024023a63cd8482af87a2f6725f1fc5c6fc4b10046e58a991c2b9db354decde5b7866c7ce614f5eaf467455ebb6b9fa395b22dbc88e415bfe70f2bc094c936
-Description: DunedainOS
- Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
- ekran logowania i ekran powitalny „Witaj w DunedainOS”.
-
-Package: dunedainos
-Architecture: all
 Version: 1.0.7
 Priority: optional
 Section: misc
@@ -45,6 +28,23 @@ MD5sum: cd4a05b5f82524aa97c071fd141c638f
 SHA1: d35a4430b082a52f64eb18533f4555c9e00d992f
 SHA256: adb088f6aef33c4213c0dcf34a0676dedbcbee20282566d2b8ddba4a5593e49b
 SHA512: 2a8e76cd8994512d9af632297d6df6209e851dbd93a1ef46abc51f3d490aec125624130b045c2d4379961f633960dedd2f3783d0cccc401eaa8d14b998f874b2
+Description: DunedainOS
+ Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
+ ekran logowania i ekran powitalny „Witaj w DunedainOS”.
+
+Package: dunedainos
+Architecture: all
+Version: 1.0.9
+Priority: optional
+Section: misc
+Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
+Depends: python3-gi, gir1.2-gtk-4.0, python3-pil, vkbasalt, btop, curl, libnotify-bin
+Filename: pool/main/dunedainos_1.0.9_all.deb
+Size: 2372120
+MD5sum: 4ccbdcdec49257a68d630ab3c9d58001
+SHA1: 96e4ff64d441df80ffa16d47b117202f4cf38944
+SHA256: fb5501f7d07fe4a61ea47777589c1cc1230a3b28be378d9ab8141ae70071ef5e
+SHA512: 38cb4f121ed34a4367db7d76dce6530ca444614bc4ca8f93f3279f3b5af36a92217d6d37baf9c46b2c1851076e58e7b1a05a99077b36371d07353ef4c3ad8d40
 Description: DunedainOS
  Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
  ekran logowania i ekran powitalny „Witaj w DunedainOS”.

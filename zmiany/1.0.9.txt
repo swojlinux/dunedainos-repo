@@ -1,0 +1,6 @@
++ Tryb konsoli: Steam na całym ekranie, sterowany padem, włączany w zakładce Granie | Console mode: full screen Steam controlled with a gamepad, turned on in the Gaming tab
++ Decky Loader jednym przełącznikiem w zakładce Granie | Decky Loader with one switch in the Gaming tab
++ Zgłoś problem w Pomocy i polecenie dunedain raport | Report a problem in Help and the dunedain raport command
++ VS Code w zakładce Aplikacje | VS Code in the Apps tab
+~ OBS nie instaluje się już przy pierwszym starcie, jest do zainstalowania w zakładce Aplikacje | OBS is no longer installed on first start, it can be installed from the Apps tab
++ Biblioteka: tryb konsoli, Decky Loader, zgłaszanie problemów i VS Code | Library: console mode, Decky Loader, reporting problems and VS Code

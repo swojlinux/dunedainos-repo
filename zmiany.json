@@ -1,6 +1,42 @@
 {
  "wersje": [
   {
+   "wersja": "1.0.9",
+   "data": "2026-12-25",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Tryb konsoli: Steam na całym ekranie, sterowany padem, włączany w zakładce Granie",
+     "en": "Console mode: full screen Steam controlled with a gamepad, turned on in the Gaming tab"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Decky Loader jednym przełącznikiem w zakładce Granie",
+     "en": "Decky Loader with one switch in the Gaming tab"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Zgłoś problem w Pomocy i polecenie dunedain raport",
+     "en": "Report a problem in Help and the dunedain raport command"
+    },
+    {
+     "typ": "dodane",
+     "pl": "VS Code w zakładce Aplikacje",
+     "en": "VS Code in the Apps tab"
+    },
+    {
+     "typ": "zmienione",
+     "pl": "OBS nie instaluje się już przy pierwszym starcie, jest do zainstalowania w zakładce Aplikacje",
+     "en": "OBS is no longer installed on first start, it can be installed from the Apps tab"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Biblioteka: tryb konsoli, Decky Loader, zgłaszanie problemów i VS Code",
+     "en": "Library: console mode, Decky Loader, reporting problems and VS Code"
+    }
+   ]
+  },
+  {
    "wersja": "1.0.8",
    "data": "2026-12-25",
    "zmiany": [
