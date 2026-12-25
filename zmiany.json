@@ -1,6 +1,17 @@
 {
  "wersje": [
   {
+   "wersja": "1.0.9.2",
+   "data": "2026-12-25",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Ikona DunedainOS w menu rEFInd",
+     "en": "DunedainOS icon in the rEFInd menu"
+    }
+   ]
+  },
+  {
    "wersja": "1.0.9.1",
    "data": "2026-12-25",
    "zmiany": [
