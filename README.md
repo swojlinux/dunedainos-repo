@@ -4,7 +4,7 @@ Repozytorium DunedainOS: motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów,
 ekran startowy, ekran powitalny i przycisk "Zaktualizuj system".
 Reszta systemu i aplikacje pochodzą z oficjalnego mirrora Ubuntu i z Flathuba.
 
-Najnowsza wersja: **1.0.7**
+Najnowsza wersja: **1.0.8**
 
 Co się zmieniło: https://swoj-linux.pl/dunedainos/zmiany.html
 

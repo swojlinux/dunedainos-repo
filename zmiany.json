@@ -1,6 +1,42 @@
 {
  "wersje": [
   {
+   "wersja": "1.0.8",
+   "data": "2026-12-25",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "\"Czy moja gra zadziała?\" w zakładce Granie: ocena ProtonDB i informacja o anti-cheacie",
+     "en": "\"Will my game work?\" on the Gaming tab: ProtonDB rating and anti-cheat info"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Lista podłączonych padów w zakładce Granie",
+     "en": "Connected controllers list on the Gaming tab"
+    },
+    {
+     "typ": "dodane",
+     "pl": "OBS Studio od razu po instalacji",
+     "en": "OBS Studio right after install"
+    },
+    {
+     "typ": "dodane",
+     "pl": "KDE Connect do zainstalowania w zakładce Aplikacje",
+     "en": "KDE Connect installable from the Apps tab"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Biblioteka: pady, nagrywanie w OBS, sprawdzanie gier",
+     "en": "Library: controllers, OBS recording, checking games"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Okno \"Co nowego\" działa także przy pierwszej aktualizacji",
+     "en": "The \"What's new\" window also works on the first update"
+    }
+   ]
+  },
+  {
    "wersja": "1.0.7",
    "data": "2026-12-25",
    "zmiany": [

@@ -1,0 +1,6 @@
++ "Czy moja gra zadziała?" w zakładce Granie: ocena ProtonDB i informacja o anti-cheacie | "Will my game work?" on the Gaming tab: ProtonDB rating and anti-cheat info
++ Lista podłączonych padów w zakładce Granie | Connected controllers list on the Gaming tab
++ OBS Studio od razu po instalacji | OBS Studio right after install
++ KDE Connect do zainstalowania w zakładce Aplikacje | KDE Connect installable from the Apps tab
++ Biblioteka: pady, nagrywanie w OBS, sprawdzanie gier | Library: controllers, OBS recording, checking games
+! Okno "Co nowego" działa także przy pierwszej aktualizacji | The "What's new" window also works on the first update
