@@ -1,0 +1,6 @@
++ Okno "Co nowego" po aktualizacji i powiadomienie o nowej wersji | "What's new" window after an update and new version notification
++ Przycisk "Zwolnij miejsce" w zakładce Mój komputer | "Free up space" button on the My computer tab
++ Polecenie dunedain z szybkimi naprawami (dźwięk, aktualizacje, Flatpak) | dunedain command with quick fixes (sound, updates, Flatpak)
++ KDE Connect na KDE i XFCE, GSConnect na GNOME | KDE Connect on KDE and XFCE, GSConnect on GNOME
++ Biblioteka: dział o kartach AMD i nowe poradniki | Library: AMD graphics section and new guides
+! Wybrana przeglądarka nie wraca do Firefoksa po aktualizacji | The chosen browser no longer reverts to Firefox after an update

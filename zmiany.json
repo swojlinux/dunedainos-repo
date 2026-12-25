@@ -1,6 +1,42 @@
 {
  "wersje": [
   {
+   "wersja": "1.0.7",
+   "data": "2026-12-25",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Okno \"Co nowego\" po aktualizacji i powiadomienie o nowej wersji",
+     "en": "\"What's new\" window after an update and new version notification"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Przycisk \"Zwolnij miejsce\" w zakładce Mój komputer",
+     "en": "\"Free up space\" button on the My computer tab"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Polecenie dunedain z szybkimi naprawami (dźwięk, aktualizacje, Flatpak)",
+     "en": "dunedain command with quick fixes (sound, updates, Flatpak)"
+    },
+    {
+     "typ": "dodane",
+     "pl": "KDE Connect na KDE i XFCE, GSConnect na GNOME",
+     "en": "KDE Connect on KDE and XFCE, GSConnect on GNOME"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Biblioteka: dział o kartach AMD i nowe poradniki",
+     "en": "Library: AMD graphics section and new guides"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Wybrana przeglądarka nie wraca do Firefoksa po aktualizacji",
+     "en": "The chosen browser no longer reverts to Firefox after an update"
+    }
+   ]
+  },
+  {
    "wersja": "1.0.6",
    "data": "2026-12-24",
    "zmiany": [

@@ -1,22 +1,5 @@
 Package: dunedainos
 Architecture: all
-Version: 1.0.4
-Priority: optional
-Section: misc
-Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
-Depends: python3-gi, gir1.2-gtk-4.0, python3-pil, vkbasalt
-Filename: pool/main/dunedainos_1.0.4_all.deb
-Size: 2343232
-MD5sum: 1cf55222eb89be2cde04ed385de25317
-SHA1: bc46958e65aaf88e0828886bb7a73cf92f9bfdcd
-SHA256: c7d27a73be9002d2c1d9af7771235cd373d6123a9748de231ebd8720e51f7bd9
-SHA512: 84f3fa92f4e1a29d718b51660a6964921d4650295ae6ccc0bedeaba0ae626ac92fbfaf46b72635cbaa26ac37d005ea1a7f51990aedae782cf6ba3d1656b729ab
-Description: DunedainOS
- Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
- ekran logowania i ekran powitalny „Witaj w DunedainOS”.
-
-Package: dunedainos
-Architecture: all
 Version: 1.0.5
 Priority: optional
 Section: misc
@@ -45,6 +28,23 @@ MD5sum: f9ff4d1a8781155fa2d255cd8d61a49b
 SHA1: 084fc124995b75ba6846df7fbf07061e90f3c473
 SHA256: 76bd5a23297fad1827ce69bda754d7097e98445bc2232daea25ffb1a2fe4fb70
 SHA512: 80024023a63cd8482af87a2f6725f1fc5c6fc4b10046e58a991c2b9db354decde5b7866c7ce614f5eaf467455ebb6b9fa395b22dbc88e415bfe70f2bc094c936
+Description: DunedainOS
+ Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
+ ekran logowania i ekran powitalny „Witaj w DunedainOS”.
+
+Package: dunedainos
+Architecture: all
+Version: 1.0.7
+Priority: optional
+Section: misc
+Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
+Depends: python3-gi, gir1.2-gtk-4.0, python3-pil, vkbasalt, btop, curl, libnotify-bin
+Filename: pool/main/dunedainos_1.0.7_all.deb
+Size: 2361512
+MD5sum: 1ae3a2511400a8eb5500b38bf0eac578
+SHA1: 2c7f77586a2742ec2a7940e43deca0e4f6b317af
+SHA256: 1ea2304a5897e58590db977be5a5402abc5723889c849bfa373756481edf9ec4
+SHA512: 617400b9836dc30f5745208302699de660db1a9ee55a29cfc3ae0b12b11a3212b1be37e8d37edc64fedb89383ab3d3ab7d68b1100b66016dc0cd8a851482c11e
 Description: DunedainOS
  Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
  ekran logowania i ekran powitalny „Witaj w DunedainOS”.
