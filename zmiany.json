@@ -1,6 +1,27 @@
 {
  "wersje": [
   {
+   "wersja": "1.0.9.1",
+   "data": "2026-12-25",
+   "zmiany": [
+    {
+     "typ": "naprawione",
+     "pl": "Tryb konsoli: nie miga i nie zostawia czarnych pól na kartach NVIDIA",
+     "en": "Console mode: no more flicker and black areas on NVIDIA cards"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Tryb konsoli przy kilku monitorach rusza na głównym, z właściwą rozdzielczością i odświeżaniem",
+     "en": "Console mode with several monitors starts on the main one, with the right resolution and refresh rate"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Opis wyjścia awaryjnego z trybu konsoli przy przełączniku i w Bibliotece",
+     "en": "Emergency exit from console mode described next to the switch and in the Library"
+    }
+   ]
+  },
+  {
    "wersja": "1.0.9",
    "data": "2026-12-25",
    "zmiany": [

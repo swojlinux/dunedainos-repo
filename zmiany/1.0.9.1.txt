@@ -1,0 +1,3 @@
+! Tryb konsoli: nie miga i nie zostawia czarnych pól na kartach NVIDIA | Console mode: no more flicker and black areas on NVIDIA cards
+! Tryb konsoli przy kilku monitorach rusza na głównym, z właściwą rozdzielczością i odświeżaniem | Console mode with several monitors starts on the main one, with the right resolution and refresh rate
++ Opis wyjścia awaryjnego z trybu konsoli przy przełączniku i w Bibliotece | Emergency exit from console mode described next to the switch and in the Library
