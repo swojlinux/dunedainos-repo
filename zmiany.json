@@ -1,6 +1,42 @@
 {
  "wersje": [
   {
+   "wersja": "1.1",
+   "data": "2026-12-26",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Aplikacje: sekcja Dla programisty z serwerem WWW (Apache albo Nginx, zamiennik XAMPP), VS Code, FileZillą, DBeaverem, GitHub Desktop i Bruno",
+     "en": "Apps: For developers section with a web server (Apache or Nginx, XAMPP replacement), VS Code, FileZilla, DBeaver, GitHub Desktop and Bruno"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Zapora sieciowa z przełącznikiem w Moim komputerze, w nowych instalacjach włączona od razu",
+     "en": "Firewall with a switch in My computer, on by default in new installs"
+    },
+    {
+     "typ": "zmienione",
+     "pl": "Zamiast trybu konsoli: Steam Big Picture w zakładce Granie",
+     "en": "Instead of console mode: Steam Big Picture in the Gaming tab"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Ustawienia programów GTK działają także na KDE",
+     "en": "GTK app settings now also apply on KDE"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Biblioteka: Warte odwiedzenia, zapora ufw, Apache i Nginx w praktyce, pierwsza strona na localhost, granie na padzie",
+     "en": "Library: Worth a visit, ufw firewall, Apache and Nginx in practice, your first site on localhost, gamepad gaming"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Motyw DunedainOS dla rEFInd: polecenie dunedain refind wlacz",
+     "en": "DunedainOS theme for rEFInd: the dunedain refind wlacz command"
+    }
+   ]
+  },
+  {
    "wersja": "1.0.9.2",
    "data": "2026-12-25",
    "zmiany": [

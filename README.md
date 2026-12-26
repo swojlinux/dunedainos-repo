@@ -8,7 +8,7 @@ To repozytorium zawiera paczkę `dunedainos`: motywy KDE, GNOME i XFCE, tapety, 
 ekran startowy, ekran powitalny, Bibliotekę z poradnikami i przycisk "Zaktualizuj system".
 Reszta systemu i aplikacje pochodzą z oficjalnego mirrora Ubuntu i z Flathuba.
 
-Najnowsza wersja: **1.0.9.2**
+Najnowsza wersja: **1.1**
 
 - Pobierz: https://swoj-linux.pl/dunedainos/
 - Co się zmieniło: https://swoj-linux.pl/dunedainos/zmiany.html
@@ -31,7 +31,7 @@ This repository holds the `dunedainos` package: KDE, GNOME and XFCE themes, wall
 boot screen, welcome screen, the Library with guides and the "Update system" button.
 The rest of the system and the apps come from the official Ubuntu mirror and from Flathub.
 
-Latest version: **1.0.9.2**
+Latest version: **1.1**
 
 - Download: https://swoj-linux.pl/dunedainos/en/
 - What's new: https://swoj-linux.pl/dunedainos/en/zmiany.html
