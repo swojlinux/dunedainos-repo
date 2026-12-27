@@ -1,0 +1,4 @@
++ Instalator: wybór 8 pulpitów, doszły Cinnamon, MATE, Budgie, LXQt i Hyprland | EN Installer: choice of 8 desktops, Cinnamon, MATE, Budgie, LXQt and Hyprland added
++ Biblioteka: wszystkie komendy dunedain z wyjaśnieniem | EN Library: all dunedain commands explained
+! XFCE i inne pulpity z instalacji faktycznie się usuwają, także przy polskich ustawieniach systemu | EN XFCE and other desktops from the install are now actually removed, also with Polish system settings
+! Zakładka Pulpit poprawnie wykrywa Budgie | EN The Desktop tab correctly detects Budgie

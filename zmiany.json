@@ -1,6 +1,32 @@
 {
  "wersje": [
   {
+   "wersja": "1.2.2",
+   "data": "2026-12-27",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Instalator: wybór 8 pulpitów, doszły Cinnamon, MATE, Budgie, LXQt i Hyprland",
+     "en": "EN Installer: choice of 8 desktops, Cinnamon, MATE, Budgie, LXQt and Hyprland added"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Biblioteka: wszystkie komendy dunedain z wyjaśnieniem",
+     "en": "EN Library: all dunedain commands explained"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "XFCE i inne pulpity z instalacji faktycznie się usuwają, także przy polskich ustawieniach systemu",
+     "en": "EN XFCE and other desktops from the install are now actually removed, also with Polish system settings"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Zakładka Pulpit poprawnie wykrywa Budgie",
+     "en": "EN The Desktop tab correctly detects Budgie"
+    }
+   ]
+  },
+  {
    "wersja": "1.2.1",
    "data": "2026-12-27",
    "zmiany": [
