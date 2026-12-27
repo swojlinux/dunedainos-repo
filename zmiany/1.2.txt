@@ -1,0 +1,6 @@
++ Zakładka Pulpit w ekranie powitalnym: instalowanie, przełączanie, naprawa i usuwanie pulpitów | EN Desktop tab in the welcome screen: install, switch, repair and remove desktops
++ Nowe pulpity do wyboru: Cinnamon, MATE, Budgie, LXQt i Hyprland | EN New desktops to choose from: Cinnamon, MATE, Budgie, LXQt and Hyprland
++ Hyprland z gotowym paskiem, menu, powiadomieniami, blokadą ekranu i tapetą DunedainOS | EN Hyprland with a ready DunedainOS bar, menu, notifications, lock screen and wallpaper
++ Polecenie dunedain pulpit | EN The dunedain pulpit command
++ Biblioteka: artykuł o pulpitach | EN Library: article about desktops
+! Instalacja LXQt nie psuje już ustawień okien XFCE | EN Installing LXQt no longer breaks XFCE window settings
