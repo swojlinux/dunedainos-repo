@@ -34,17 +34,17 @@ Description: DunedainOS
 
 Package: dunedainos
 Architecture: all
-Version: 1.2
+Version: 1.2.3
 Priority: optional
 Section: misc
 Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
 Depends: python3-gi, gir1.2-gtk-4.0, python3-pil, vkbasalt, btop, curl, libnotify-bin
-Filename: pool/main/dunedainos_1.2_all.deb
-Size: 2399300
-MD5sum: 8108c144e9836b93647c2041270e5224
-SHA1: acd45ed08cfb27e9e839ecc3f3ec35c5655b0f00
-SHA256: ee57be1676295d8765177b54eba2ad69c9ae99f9ac6dd82dfaaacde315f3b248
-SHA512: ff03057b5d670da7760f649ddac87fc003dd47e2fe4f020922b8aee0f4c64f338180dae761d2df584173712f5221963bb26e46f1664933777a9e29d8e113b701
+Filename: pool/main/dunedainos_1.2.3_all.deb
+Size: 2497460
+MD5sum: 4977d6af5cf06949d475c8758fdfdfd9
+SHA1: 7417c4df1d8473f996a3d273bfceebc9016a3fbb
+SHA256: ca0313e70cfef8fc615bea1843f9de0be38f5182e95952c841ba3b54620d5e66
+SHA512: c5043e2bb88cca4d853fb5a2c2ae07bb06384419980b3b43a957fe8253c58ad1695f33294c695a934979cf00b329a78101fe9a353e8f33316023d27989f9f910
 Description: DunedainOS
  Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
  ekran logowania i ekran powitalny „Witaj w DunedainOS”.

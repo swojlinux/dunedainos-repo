@@ -1,0 +1,3 @@
++ Pełny motyw DunedainOS dla rEFInd: ikony systemów i narzędzi oraz własna czcionka | EN Full DunedainOS rEFInd theme: system and tool icons and its own font
++ Zakładka Pulpit: osobne przyciski Napraw, Przywróć wygląd i Przywróć kopię | EN Desktop tab: separate Repair, Reset look and Restore backup buttons
+~ Napraw nie zmienia już ustawień pulpitu | EN Repair no longer changes desktop settings

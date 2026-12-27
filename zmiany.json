@@ -1,6 +1,27 @@
 {
  "wersje": [
   {
+   "wersja": "1.2.3",
+   "data": "2026-12-27",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Pełny motyw DunedainOS dla rEFInd: ikony systemów i narzędzi oraz własna czcionka",
+     "en": "EN Full DunedainOS rEFInd theme: system and tool icons and its own font"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Zakładka Pulpit: osobne przyciski Napraw, Przywróć wygląd i Przywróć kopię",
+     "en": "EN Desktop tab: separate Repair, Reset look and Restore backup buttons"
+    },
+    {
+     "typ": "zmienione",
+     "pl": "Napraw nie zmienia już ustawień pulpitu",
+     "en": "EN Repair no longer changes desktop settings"
+    }
+   ]
+  },
+  {
    "wersja": "1.2.2",
    "data": "2026-12-27",
    "zmiany": [
