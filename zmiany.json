@@ -1,6 +1,32 @@
 {
  "wersje": [
   {
+   "wersja": "1.2.1",
+   "data": "2026-12-27",
+   "zmiany": [
+    {
+     "typ": "naprawione",
+     "pl": "Usuwanie pulpitu działa też dla XFCE i innych pulpitów z instalacji, a podstawa systemu i doinstalowane programy zostają",
+     "en": "EN Removing a desktop now works for XFCE and other desktops from the install, and the base system and your own apps stay"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Gdy pulpitu nie da się usunąć, pojawia się błąd zamiast komunikatu o sukcesie",
+     "en": "EN If a desktop cannot be removed you get an error instead of a success message"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Pasek, powiadomienia i agent haseł Hyprlanda nie włączają się już w KDE, GNOME i innych pulpitach",
+     "en": "EN Hyprland's bar, notifications and password agent no longer start in KDE, GNOME and other desktops"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Bluetooth z XFCE nie dubluje się już w KDE i GNOME, KDE Connect nie gryzie się z GSConnect w GNOME, a blokada ekranu XFCE nie startuje w innych pulpitach",
+     "en": "EN XFCE's Bluetooth applet no longer duplicates in KDE and GNOME, KDE Connect no longer clashes with GSConnect in GNOME, and the XFCE screen locker no longer starts in other desktops"
+    }
+   ]
+  },
+  {
    "wersja": "1.2",
    "data": "2026-12-27",
    "zmiany": [
