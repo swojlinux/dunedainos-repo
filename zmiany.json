@@ -1,6 +1,22 @@
 {
  "wersje": [
   {
+   "wersja": "1.2.4",
+   "data": "2026-12-29",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Ekran powitalny: zakładka Diagnostyka ze sprawdzeniami i naprawami (pliki systemu, paczki, dyski, sieć, bateria, temperatury, dziennik, start, test RAM)",
+     "en": "EN Welcome screen: Diagnostics tab with checks and fixes (system files, packages, disks, network, battery, temperatures, log, boot, RAM test)"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Biblioteka: artykuł o szybkiej diagnostyce",
+     "en": "EN Library: article about quick diagnostics"
+    }
+   ]
+  },
+  {
    "wersja": "1.2.3",
    "data": "2026-12-27",
    "zmiany": [
