@@ -1,6 +1,42 @@
 {
  "wersje": [
   {
+   "wersja": "1.3.1",
+   "data": "2026-12-29",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Jasność monitorów zewnętrznych z poziomu KDE (ddcutil)",
+     "en": "EN"
+    },
+    {
+     "typ": "zmienione",
+     "pl": "External monitor brightness from KDE (ddcutil)",
+     "en": "External monitor brightness from KDE (ddcutil)"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Diagnostyka: poprawne odczyty pamięci i temperatur przy",
+     "en": "Diagnostyka: poprawne odczyty pamięci i temperatur przy"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "polskich ustawieniach",
+     "en": "EN Diagnostics: correct memory and"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "temperature readings with Polish settings",
+     "en": "temperature readings with Polish settings"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Diagnostyka: bez fałszywych alarmów o plikach systemu i znanych, niegroźnych błędach w dzienniku",
+     "en": "EN Diagnostics: no false alarms about system files and known harmless log errors"
+    }
+   ]
+  },
+  {
    "wersja": "1.3",
    "data": "2026-12-29",
    "zmiany": [

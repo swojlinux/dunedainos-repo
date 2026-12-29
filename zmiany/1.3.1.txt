@@ -1,0 +1,6 @@
++ Jasność monitorów zewnętrznych z poziomu KDE (ddcutil) | EN 
+External monitor brightness from KDE (ddcutil)
+! Diagnostyka: poprawne odczyty pamięci i temperatur przy 
+! polskich ustawieniach | EN Diagnostics: correct memory and 
+! temperature readings with Polish settings
+! Diagnostyka: bez fałszywych alarmów o plikach systemu i znanych, niegroźnych błędach w dzienniku | EN Diagnostics: no false alarms about system files and known harmless log errors
