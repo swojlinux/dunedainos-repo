@@ -1,0 +1,3 @@
++ Ekran powitalny: zakładka Diagnostyka ze sprawdzeniami i naprawami (pliki systemu, paczki, dyski, sieć, bateria, temperatury, dziennik, start, test RAM) | EN Welcome screen: Diagnostics tab with checks and fixes (system files, packages, disks, network, battery, temperatures, log, boot, RAM test)
++ Biblioteka: artykuł o szybkiej diagnostyce | EN Library: article about quick diagnostics
+~ Diagnostyka pokazuje czytelne podsumowanie wyniku, a pełny tekst jest pod przyciskiem Pokaż szczegóły | EN Diagnostics shows a clear result summary, with the full text under Show details

@@ -1,22 +1,5 @@
 Package: dunedainos
 Architecture: all
-Version: 1.2.2
-Priority: optional
-Section: misc
-Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
-Depends: python3-gi, gir1.2-gtk-4.0, python3-pil, vkbasalt, btop, curl, libnotify-bin
-Filename: pool/main/dunedainos_1.2.2_all.deb
-Size: 2403772
-MD5sum: d82ffbf59bdbef6cf0ac8a03c2cf3bcc
-SHA1: 78dd97f146a83f2fe696ea6cfe790e4bcfee87da
-SHA256: 2c9f4fd8df60009310d725deac3b25b29bba4e89f57a035afdaf84a011eb5b57
-SHA512: aa9cb5ca1d84f398882cee982e40348adeb675d48efa5debbbaaecd1a0aaa42536d304151095f74fe5d39850c81ef5551e01c3a48ded5fba66f813b79549efa2
-Description: DunedainOS
- Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
- ekran logowania i ekran powitalny „Witaj w DunedainOS”.
-
-Package: dunedainos
-Architecture: all
 Version: 1.2.3
 Priority: optional
 Section: misc
@@ -45,6 +28,23 @@ MD5sum: d27064cfc9b47fc3530f7a7b0526e76f
 SHA1: 34e7a995107c91f36d5c036335dd184783b2edf5
 SHA256: 1aac8d315dd4f4f53ae5c0c4008505c6a482108191abee90c0fe396cede5c561
 SHA512: f210780f8e3729526ee1e9a05a169dbe0c4ca68b15bd9748c27a19f87a040164fabdd33d5cd35e69ba67ad645d9f7c671f8d408e57968627ad517e8f26434a36
+Description: DunedainOS
+ Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
+ ekran logowania i ekran powitalny „Witaj w DunedainOS”.
+
+Package: dunedainos
+Architecture: all
+Version: 1.3
+Priority: optional
+Section: misc
+Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
+Depends: python3-gi, gir1.2-gtk-4.0, python3-pil, vkbasalt, btop, curl, libnotify-bin, smartmontools, lm-sensors, upower, memtest86+
+Filename: pool/main/dunedainos_1.3_all.deb
+Size: 2505276
+MD5sum: ec25fefcd7b304a7f49b3d339bf98fc8
+SHA1: 2a091cb095cba650542266290ce21d37e5c7ad52
+SHA256: 3108c81821dcfcb97f143539447e1d90e8f520581ef8eef1214fc84c93e2e2a8
+SHA512: fe3c17a5d884b711e522fe71df7c27c5b4a5522b36dbb71c7c118acbb6c958b7517299128bd8199e2911bf53658e66eb0f932dd624bf0624e38deae3cf9721ab
 Description: DunedainOS
  Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
  ekran logowania i ekran powitalny „Witaj w DunedainOS”.
