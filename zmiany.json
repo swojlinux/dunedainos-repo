@@ -28,6 +28,26 @@
      "typ": "bezpieczenstwo",
      "pl": "Aktualizacja działa też obok pulpitu LXQt",
      "en": "EN Update now works alongside the LXQt desktop"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Mój komputer: formatowanie nowego dysku i montowanie na stałe",
+     "en": "My computer: format a new disk and mount disks permanently + Diagnostyka ostrzega o prawie pełnym dysku | Diagnostics warns about an"
+    },
+    {
+     "typ": "zmienione",
+     "pl": "almost full disk ~ Grupy LVM widoczne jako jedna pozycja",
+     "en": "LVM groups shown as one entry"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Diagnostyka: mniej fałszywych alarmów",
+     "en": "Diagnostics: fewer false alarms"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Aktualizacja działa też obok pulpitu LXQt",
+     "en": "Updates now work alongside the LXQt desktop"
     }
    ]
   },
