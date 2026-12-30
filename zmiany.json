@@ -1,6 +1,22 @@
 {
  "wersje": [
   {
+   "wersja": "1.3.2",
+   "data": "2026-12-30",
+   "zmiany": [
+    {
+     "typ": "naprawione",
+     "pl": "Drukarki sieciowe i USB są wykrywane od razu (doszły avahi, cups-browsed i ipp-usb)",
+     "en": "EN Network and USB printers are detected right away (avahi, cups-browsed and ipp-usb added)"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Skanowanie bez sterownika w drukarkach wielofunkcyjnych (sane-airscan)",
+     "en": "EN Driverless scanning on multifunction printers (sane-airscan)"
+    }
+   ]
+  },
+  {
    "wersja": "1.3.1",
    "data": "2026-12-29",
    "zmiany": [

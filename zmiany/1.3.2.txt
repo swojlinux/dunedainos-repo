@@ -1,0 +1,2 @@
+! Drukarki sieciowe i USB są wykrywane od razu (doszły avahi, cups-browsed i ipp-usb) | EN Network and USB printers are detected right away (avahi, cups-browsed and ipp-usb added)
++ Skanowanie bez sterownika w drukarkach wielofunkcyjnych (sane-airscan) | EN Driverless scanning on multifunction printers (sane-airscan)
