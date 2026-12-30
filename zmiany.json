@@ -1,6 +1,37 @@
 {
  "wersje": [
   {
+   "wersja": "1.4",
+   "data": "2026-12-30",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Mój komputer: formatowanie nowego dysku i montowanie na stałe",
+     "en": "EN My computer: format a new disk and mount disks permanently"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Diagnostyka ostrzega o prawie pełnym dysku",
+     "en": "EN Diagnostics warns about an almost full disk"
+    },
+    {
+     "typ": "zmienione",
+     "pl": "Grupy LVM widoczne jako jedna pozycja",
+     "en": "EN LVM groups shown as one entry"
+    },
+    {
+     "typ": "bezpieczenstwo",
+     "pl": "Poprawki Diagnostyki: mniej fałszywych alarmów",
+     "en": "EN Diagnostics fixes: fewer false alarms"
+    },
+    {
+     "typ": "bezpieczenstwo",
+     "pl": "Aktualizacja działa też obok pulpitu LXQt",
+     "en": "EN Update now works alongside the LXQt desktop"
+    }
+   ]
+  },
+  {
    "wersja": "1.3.2",
    "data": "2026-12-30",
    "zmiany": [

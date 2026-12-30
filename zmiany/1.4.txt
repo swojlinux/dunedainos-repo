@@ -1,0 +1,5 @@
++ Mój komputer: formatowanie nowego dysku i montowanie na stałe | EN My computer: format a new disk and mount disks permanently
++ Diagnostyka ostrzega o prawie pełnym dysku | EN Diagnostics warns about an almost full disk
+~ Grupy LVM widoczne jako jedna pozycja | EN LVM groups shown as one entry
+* Poprawki Diagnostyki: mniej fałszywych alarmów | EN Diagnostics fixes: fewer false alarms
+* Aktualizacja działa też obok pulpitu LXQt | EN Update now works alongside the LXQt desktop
