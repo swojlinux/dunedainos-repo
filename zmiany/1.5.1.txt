@@ -1,0 +1,3 @@
+~ rEFInd: oryginalne logo systemów i nowa ikona DunedainOS | rEFInd: original system logos and a new DunedainOS icon
+! rEFInd: czytelny napis pod ikonami | rEFInd: readable text under the icons
++ Nowy wygląd rEFInd trafia na dysk razem z aktualizacją | The new rEFInd look is applied automatically with updates

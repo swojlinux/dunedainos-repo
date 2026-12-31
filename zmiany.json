@@ -1,6 +1,27 @@
 {
  "wersje": [
   {
+   "wersja": "1.5.1",
+   "data": "2026-12-31",
+   "zmiany": [
+    {
+     "typ": "zmienione",
+     "pl": "rEFInd: oryginalne logo systemów i nowa ikona DunedainOS",
+     "en": "rEFInd: original system logos and a new DunedainOS icon"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "rEFInd: czytelny napis pod ikonami",
+     "en": "rEFInd: readable text under the icons"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Nowy wygląd rEFInd trafia na dysk razem z aktualizacją",
+     "en": "The new rEFInd look is applied automatically with updates"
+    }
+   ]
+  },
+  {
    "wersja": "1.5",
    "data": "2026-12-31",
    "zmiany": [

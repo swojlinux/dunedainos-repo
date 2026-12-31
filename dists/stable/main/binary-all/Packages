@@ -1,22 +1,5 @@
 Package: dunedainos
 Architecture: all
-Version: 1.3.2
-Priority: optional
-Section: misc
-Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
-Depends: python3-gi, gir1.2-gtk-4.0, python3-pil, vkbasalt, btop, curl, libnotify-bin, smartmontools, lm-sensors, upower, memtest86+, ddcutil, avahi-daemon, libnss-mdns, cups-browsed, ipp-usb, sane-airscan
-Filename: pool/main/dunedainos_1.3.2_all.deb
-Size: 2506840
-MD5sum: 3cdbda72ac6a15359f5874048ae87de6
-SHA1: cc21427d59323584f8822beb54832e75b70c2715
-SHA256: e5a89f5844209514f08ae6e017a0c98db1a5913a62115deab63c96c291d7cddc
-SHA512: b08a5099181fcc3461fc09601c8c1cd55bc14e96b7ca4e9678094caa3290e63d9c63e7f824b7b811ce9a5e01fbfe576c0d4cd7a33fef00f91d47f235b792f569
-Description: DunedainOS
- Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
- ekran logowania i ekran powitalny „Witaj w DunedainOS”.
-
-Package: dunedainos
-Architecture: all
 Version: 1.4
 Priority: optional
 Section: misc
@@ -31,6 +14,26 @@ MD5sum: e4d869360c62480b74e4585d917aa27d
 SHA1: 5b4f6272ca4a94e2684f8cced67ae26c50a80002
 SHA256: cb4a5402c3596768c12e1499d7cab1fe8bdc9cfa4945a3babce758e36c05cbd8
 SHA512: 1ce61aafddd0e52310ce47f39e5ff446a4857476c4f789e6fa10a4d1d057b0495586ee8f0d18ec98c70c15e4f1ecb3c72f3581440c8d5da684d179386e4deeeb
+Description: DunedainOS
+ Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
+ ekran logowania i ekran powitalny „Witaj w DunedainOS”.
+
+Package: dunedainos
+Architecture: all
+Version: 1.5.1
+Priority: optional
+Section: misc
+Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
+Provides: dunedainos-wyglad
+Depends: python3-gi, gir1.2-gtk-4.0, python3-pil, vkbasalt, btop, curl, libnotify-bin, smartmontools, lm-sensors, upower, memtest86+, ddcutil, avahi-daemon, libnss-mdns, cups-browsed, ipp-usb, sane-airscan, exfatprogs, ntfs-3g, btrfs-progs, fdisk
+Conflicts: dunedainos-wyglad
+Replaces: dunedainos-wyglad
+Filename: pool/main/dunedainos_1.5.1_all.deb
+Size: 2753940
+MD5sum: 6611df0b74f4b60ca1866bc9d1e30358
+SHA1: 8a56d7008bb609b616b1fd1bcc805a2eb7837654
+SHA256: 36c818ca3e5c16115d9551b6cbdefdba2b1e296fafa266b7f123eefcaa506d9f
+SHA512: ee0e686f72912e4e8fc79a7d6c06d0810b9cd39a8ff47a1b97d305b6f8ce62a518ff2279d31803480c81fe196077120f22a51d77ee5f89c7977c7d4970f9655d
 Description: DunedainOS
  Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
  ekran logowania i ekran powitalny „Witaj w DunedainOS”.
