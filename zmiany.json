@@ -1,6 +1,37 @@
 {
  "wersje": [
   {
+   "wersja": "1.5",
+   "data": "2026-12-31",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Wybór programu rozruchowego w instalatorze: GRUB, rEFInd albo systemd-boot",
+     "en": "Boot loader choice in the installer: GRUB, rEFInd or systemd-boot"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Aktualizacja systemu w okienku z paskiem postępu zamiast terminala",
+     "en": "System update in a window with a progress bar instead of a terminal"
+    },
+    {
+     "typ": "zmienione",
+     "pl": "Partycja EFI dla nowych instalacji ma 1 GB",
+     "en": "The EFI partition for new installs is 1 GB"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Parametry jądra dopisane w /etc/default/grub znów działają",
+     "en": "Kernel parameters added in /etc/default/grub work again"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Aktualizacja nie pyta już o pliki konfiguracji",
+     "en": "Updates no longer ask about configuration files"
+    }
+   ]
+  },
+  {
    "wersja": "1.4",
    "data": "2026-12-30",
    "zmiany": [

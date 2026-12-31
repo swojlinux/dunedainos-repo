@@ -1,0 +1,5 @@
++ Wybór programu rozruchowego w instalatorze: GRUB, rEFInd albo systemd-boot | Boot loader choice in the installer: GRUB, rEFInd or systemd-boot
++ Aktualizacja systemu w okienku z paskiem postępu zamiast terminala | System update in a window with a progress bar instead of a terminal
+~ Partycja EFI dla nowych instalacji ma 1 GB | The EFI partition for new installs is 1 GB
+! Parametry jądra dopisane w /etc/default/grub znów działają | Kernel parameters added in /etc/default/grub work again
+! Aktualizacja nie pyta już o pliki konfiguracji | Updates no longer ask about configuration files
