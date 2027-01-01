@@ -1,0 +1,1 @@
+! Numer wersji systemu aktualizuje się razem z paczką | The system version number now updates together with the package

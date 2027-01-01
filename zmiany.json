@@ -1,6 +1,17 @@
 {
  "wersje": [
   {
+   "wersja": "1.5.2",
+   "data": "2027-01-01",
+   "zmiany": [
+    {
+     "typ": "naprawione",
+     "pl": "Numer wersji systemu aktualizuje się razem z paczką",
+     "en": "The system version number now updates together with the package"
+    }
+   ]
+  },
+  {
    "wersja": "1.5.1",
    "data": "2026-12-31",
    "zmiany": [
