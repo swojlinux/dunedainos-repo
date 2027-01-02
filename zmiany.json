@@ -1,6 +1,37 @@
 {
  "wersje": [
   {
+   "wersja": "1.5.3",
+   "data": "2027-01-02",
+   "zmiany": [
+    {
+     "typ": "dodane",
+     "pl": "Starsze karty AMD (HD 7000, R7/R9 200, APU Kaveri/Kabini) dostają sterownik amdgpu z Vulkanem",
+     "en": "Older AMD cards (HD 7000, R7/R9 200, Kaveri/Kabini APUs) get the amdgpu driver with Vulkan"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Karty NVIDIA GTX 400-700 zostają na nouveau zamiast czarnego ekranu",
+     "en": "NVIDIA GTX 400-700 cards stay on nouveau instead of a black screen"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Zakładka Sterowniki i test systemu pokazują, czy Vulkan działa na karcie",
+     "en": "The Drivers tab and the system check show whether Vulkan runs on the graphics card"
+    },
+    {
+     "typ": "dodane",
+     "pl": "Artykuł w Bibliotece: Stara karta graficzna",
+     "en": "Library article: Old graphics card"
+    },
+    {
+     "typ": "naprawione",
+     "pl": "Przycisk instalacji sterownika NVIDIA działa poprawnie",
+     "en": "The NVIDIA driver install button works correctly"
+    }
+   ]
+  },
+  {
    "wersja": "1.5.2",
    "data": "2027-01-01",
    "zmiany": [

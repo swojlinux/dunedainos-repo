@@ -40,7 +40,7 @@ Description: DunedainOS
 
 Package: dunedainos
 Architecture: all
-Version: 1.5
+Version: 1.5.3
 Priority: optional
 Section: misc
 Maintainer: DunedainOS <dunedainos@swoj-linux.pl>
@@ -48,12 +48,12 @@ Provides: dunedainos-wyglad
 Depends: python3-gi, gir1.2-gtk-4.0, python3-pil, vkbasalt, btop, curl, libnotify-bin, smartmontools, lm-sensors, upower, memtest86+, ddcutil, avahi-daemon, libnss-mdns, cups-browsed, ipp-usb, sane-airscan, exfatprogs, ntfs-3g, btrfs-progs, fdisk
 Conflicts: dunedainos-wyglad
 Replaces: dunedainos-wyglad
-Filename: pool/main/dunedainos_1.5_all.deb
-Size: 2523824
-MD5sum: d4c4182889352ba2a1b711d99f860eb7
-SHA1: e0bd916d05c0951b3f287a035429ab1ac14d6de1
-SHA256: 0b61f27a7859dafe1ce2e0449f1dbec327e26ce923f54e8f31f72c6477e9e0bd
-SHA512: b9ea23ba4744248b054c4d41b1ab02cbd15942795a63ef576dd6a3df83eae1f6b4925f4fcaadf642d2c03c7d6bf344f0c340b2cc809be0a4de46df5b75585ca5
+Filename: pool/main/dunedainos_1.5.3_all.deb
+Size: 2757036
+MD5sum: 201553b69c66dd7e94f857cb7a750966
+SHA1: 0539198602e1599361cfebd6d01997c56c135d66
+SHA256: 5ca31cc0062d657b7f9f14dc114ce82cd9cad66e6b30d877e355195ad3c2067a
+SHA512: 9ed1479b00de16dfdff26ea432f0c33b5d4170648d52576d9ba9f37cf7cc12f15bfbf76eea198d09dd355f49ea91297e4974837e49a9fbfeeb80c5ba1663f3b6
 Description: DunedainOS
  Motywy KDE, GNOME i XFCE, tapety, gwiazda Dúnedainów, ekran startowy,
  ekran logowania i ekran powitalny „Witaj w DunedainOS”.
